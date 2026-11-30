@@ -1,13 +1,16 @@
-import { CORE_CONCEPTS } from "./data";
+import { CORE_CONCEPTS, EXAMPLES } from "./data";
 import CoreConcept from "./components/CoreConcept";
 import Header from "./components/Header";
 import TabButton from "./components/TabButton";
+import { useState } from "react";
 
 function App() {
-  let selectedTopic = "Please Choose A Topic";
+  // let selectedTopic = "Please Choose A Topic";
+
+  const [selectedTopic, setSelectedTopic] = useState("Please Choose A Topic");
 
   function handleClick(value) {
-    selectedTopic = value;
+    setSelectedTopic(value);
     console.log(selectedTopic);
   }
 
@@ -35,7 +38,13 @@ function App() {
             <TabButton onSelect={() => handleClick("state")}>state</TabButton>
           </menu>
         </section>
-        {selectedTopic}
+        <div id="tab-content">
+          <h3>{EXAMPLES[selectedTopic].title}</h3>
+          <p>{EXAMPLES[selectedTopic].descripition}</p>
+          <pre>
+            <code>CODE</code>
+          </pre>
+        </div>
       </main>
     </div>
   );
