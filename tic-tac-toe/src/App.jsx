@@ -1,4 +1,4 @@
-import Player from "./components/player";
+import Player from "./components/Player";
 
 function App() {
   return (
@@ -10,6 +10,7 @@ function App() {
         </ol>
         GAME BOARD
       </div>
+      LOGS
     </main>
   );
 }
