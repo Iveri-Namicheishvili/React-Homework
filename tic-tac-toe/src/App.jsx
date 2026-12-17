@@ -5,8 +5,8 @@ function App() {
     <main>
       <div id="game-container">
         <ol id="players">
-          <Player />
-          <Player />
+          <Player name="player1" symbol="X" />
+          <Player name="player2" symbol="O" />
         </ol>
         GAME BOARD
       </div>
